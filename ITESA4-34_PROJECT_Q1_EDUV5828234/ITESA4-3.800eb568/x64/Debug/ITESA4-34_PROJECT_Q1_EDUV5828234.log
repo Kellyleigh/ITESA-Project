@@ -1,0 +1,23 @@
+﻿  croutine.c
+  event_groups.c
+  list.c
+  port.c
+C:\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\portable\MSVC-MingW\port.c(173,20): warning C4244: 'function': conversion from 'TickType_t' to 'DWORD', possible loss of data
+  heap_4.c
+  queue.c
+  stream_buffer.c
+  tasks.c
+  timers.c
+  main.c
+  Generating Code...
+ITESA4-3.800eb568\x64\Debug\croutine.obj : warning LNK4042: object specified more than once; extras ignored
+ITESA4-3.800eb568\x64\Debug\event_groups.obj : warning LNK4042: object specified more than once; extras ignored
+ITESA4-3.800eb568\x64\Debug\heap_4.obj : warning LNK4042: object specified more than once; extras ignored
+ITESA4-3.800eb568\x64\Debug\list.obj : warning LNK4042: object specified more than once; extras ignored
+ITESA4-3.800eb568\x64\Debug\main.obj : warning LNK4042: object specified more than once; extras ignored
+ITESA4-3.800eb568\x64\Debug\port.obj : warning LNK4042: object specified more than once; extras ignored
+ITESA4-3.800eb568\x64\Debug\queue.obj : warning LNK4042: object specified more than once; extras ignored
+ITESA4-3.800eb568\x64\Debug\stream_buffer.obj : warning LNK4042: object specified more than once; extras ignored
+ITESA4-3.800eb568\x64\Debug\tasks.obj : warning LNK4042: object specified more than once; extras ignored
+ITESA4-3.800eb568\x64\Debug\timers.obj : warning LNK4042: object specified more than once; extras ignored
+  ITESA4-34_PROJECT_Q1_EDUV5828234.vcxproj -> C:\Users\kelly\source\repos\ITESA4-34_PROJECT_Q1_EDUV5828234\x64\Debug\ITESA4-34_PROJECT_Q1_EDUV5828234.exe

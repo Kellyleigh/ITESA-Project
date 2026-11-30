@@ -1,0 +1,7 @@
+# Industrial Plant Monitoring Log
+# Columns: Timestamp_ms, Pressure_kPa, Vibration_g
+Timestamp: 10010ms, Pressure: 101.07 kPa, Vibration: 0.60 g
+Timestamp: 20010ms, Pressure: 100.66 kPa, Vibration: 0.65 g
+Timestamp: 30010ms, Pressure: 100.63 kPa, Vibration: 0.67 g
+Timestamp: 40010ms, Pressure: 100.48 kPa, Vibration: 0.69 g
+Timestamp: 50010ms, Pressure: 100.41 kPa, Vibration: 0.71 g

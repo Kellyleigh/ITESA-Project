@@ -1,0 +1,3 @@
+# Traffic Light Log
+# Columns: Timestamp_ms, North-South, East-West, Note
+Timestamp: 10ms, North-South: Green, East-West: Red, Start

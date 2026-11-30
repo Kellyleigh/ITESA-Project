@@ -1,0 +1,10 @@
+C:\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\croutine.c;C:\Users\kelly\source\repos\ITESA4-34_PROJECT_Q2_EDUV5828234\ITESA4-3.24090b1c\x64\Debug\croutine.obj
+C:\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\event_groups.c;C:\Users\kelly\source\repos\ITESA4-34_PROJECT_Q2_EDUV5828234\ITESA4-3.24090b1c\x64\Debug\event_groups.obj
+C:\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\list.c;C:\Users\kelly\source\repos\ITESA4-34_PROJECT_Q2_EDUV5828234\ITESA4-3.24090b1c\x64\Debug\list.obj
+C:\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\portable\MemMang\heap_4.c;C:\Users\kelly\source\repos\ITESA4-34_PROJECT_Q2_EDUV5828234\ITESA4-3.24090b1c\x64\Debug\heap_4.obj
+C:\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\portable\MSVC-MingW\port.c;C:\Users\kelly\source\repos\ITESA4-34_PROJECT_Q2_EDUV5828234\ITESA4-3.24090b1c\x64\Debug\port.obj
+C:\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\queue.c;C:\Users\kelly\source\repos\ITESA4-34_PROJECT_Q2_EDUV5828234\ITESA4-3.24090b1c\x64\Debug\queue.obj
+C:\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\stream_buffer.c;C:\Users\kelly\source\repos\ITESA4-34_PROJECT_Q2_EDUV5828234\ITESA4-3.24090b1c\x64\Debug\stream_buffer.obj
+C:\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\tasks.c;C:\Users\kelly\source\repos\ITESA4-34_PROJECT_Q2_EDUV5828234\ITESA4-3.24090b1c\x64\Debug\tasks.obj
+C:\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\timers.c;C:\Users\kelly\source\repos\ITESA4-34_PROJECT_Q2_EDUV5828234\ITESA4-3.24090b1c\x64\Debug\timers.obj
+C:\Users\kelly\source\repos\ITESA4-34_PROJECT_Q2_EDUV5828234\main.c;C:\Users\kelly\source\repos\ITESA4-34_PROJECT_Q2_EDUV5828234\ITESA4-3.24090b1c\x64\Debug\main.obj

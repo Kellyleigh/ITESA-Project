@@ -1,0 +1,144 @@
+[INFO]       10 ms Normal Vehicle Detected. Vehicle ID: V001
+[INFO]      110 ms Slot ID: P01, Vehicle ID: V001, Assigned, Priority: Normal
+[INFO]      110 ms Remaining Available Slots: 19
+[INFO]     2010 ms Remaining Available Slots: 19
+[INFO]     2010 ms Slot ID: P02, Vehicle ID: V002, Assigned, Priority: Normal
+[INFO]     2010 ms Remaining Available Slots: 18
+[INFO]     2010 ms Normal Vehicle Detected. Vehicle ID: V002
+[INFO]     4010 ms Remaining Available Slots: 18
+[INFO]     4010 ms Normal Vehicle Detected. Vehicle ID: V003
+[INFO]     4110 ms Slot ID: P03, Vehicle ID: V003, Assigned, Priority: Normal
+[INFO]     4110 ms Remaining Available Slots: 17
+[INFO]     6010 ms Remaining Available Slots: 17
+[INFO]     6010 ms Slot ID: P04, Vehicle ID: V004, Assigned, Priority: Normal
+[INFO]     6010 ms Remaining Available Slots: 16
+[INFO]     6010 ms Normal Vehicle Detected. Vehicle ID: V004
+[ALERT]     7010 ms Vehicle Exit Detected. Slot ID: P02, Vehicle ID: V002
+[INFO]     7010 ms Slot Released: P02
+[INFO]     7010 ms Updated Available Slots: 17
+[INFO]     8010 ms Remaining Available Slots: 17
+[INFO]     8010 ms Normal Vehicle Detected. Vehicle ID: V005
+[INFO]     8110 ms Slot ID: P02, Vehicle ID: V005, Assigned, Priority: Normal
+[INFO]     8110 ms Remaining Available Slots: 16
+[INFO]    10010 ms Remaining Available Slots: 16
+[INFO]    10010 ms Slot ID: P05, Vehicle ID: V006, Assigned, Priority: Normal
+[INFO]    10010 ms Remaining Available Slots: 15
+[INFO]    10010 ms Normal Vehicle Detected. Vehicle ID: V006
+[WARNING]    11010 ms Slot ID: P06, Vehicle ID: VIP001, Assigned, Priority: VIP
+[INFO]    11010 ms Remaining Available Slots: 14
+[WARNING]    11010 ms VIP Vehicle Detected! Vehicle ID: VIP001
+[INFO]    12010 ms Remaining Available Slots: 14
+[INFO]    12010 ms Normal Vehicle Detected. Vehicle ID: V007
+[INFO]    12110 ms Slot ID: P07, Vehicle ID: V007, Assigned, Priority: Normal
+[INFO]    12110 ms Remaining Available Slots: 13
+[INFO]    14010 ms Remaining Available Slots: 13
+[INFO]    14010 ms Slot ID: P08, Vehicle ID: V008, Assigned, Priority: Normal
+[INFO]    14010 ms Remaining Available Slots: 12
+[INFO]    14010 ms Normal Vehicle Detected. Vehicle ID: V008
+[INFO]    16010 ms Remaining Available Slots: 12
+[INFO]    16010 ms Normal Vehicle Detected. Vehicle ID: V009
+[INFO]    16110 ms Slot ID: P09, Vehicle ID: V009, Assigned, Priority: Normal
+[INFO]    16110 ms Remaining Available Slots: 11
+[ALERT]    17010 ms Vehicle Exit Detected. Slot ID: P09, Vehicle ID: V009
+[INFO]    17010 ms Slot Released: P09
+[INFO]    17010 ms Updated Available Slots: 12
+[INFO]    18010 ms Remaining Available Slots: 12
+[INFO]    18010 ms Slot ID: P09, Vehicle ID: V010, Assigned, Priority: Normal
+[INFO]    18010 ms Remaining Available Slots: 11
+[INFO]    18010 ms Normal Vehicle Detected. Vehicle ID: V010
+[INFO]    20010 ms Remaining Available Slots: 11
+[INFO]    20010 ms Normal Vehicle Detected. Vehicle ID: V011
+[INFO]    20110 ms Slot ID: P10, Vehicle ID: V011, Assigned, Priority: Normal
+[INFO]    20110 ms Remaining Available Slots: 10
+[INFO]    22010 ms Remaining Available Slots: 10
+[INFO]    22010 ms Slot ID: P11, Vehicle ID: V012, Assigned, Priority: Normal
+[INFO]    22010 ms Remaining Available Slots: 9
+[INFO]    22010 ms Normal Vehicle Detected. Vehicle ID: V012
+[INFO]    24010 ms Remaining Available Slots: 9
+[INFO]    24010 ms Normal Vehicle Detected. Vehicle ID: V013
+[INFO]    24110 ms Slot ID: P12, Vehicle ID: V013, Assigned, Priority: Normal
+[INFO]    24110 ms Remaining Available Slots: 8
+[WARNING]    25010 ms VIP Vehicle Detected! Vehicle ID: VIP002
+[WARNING]    25110 ms Slot ID: P13, Vehicle ID: VIP002, Assigned, Priority: VIP
+[INFO]    25110 ms Remaining Available Slots: 7
+[INFO]    26010 ms Remaining Available Slots: 7
+[INFO]    26010 ms Slot ID: P14, Vehicle ID: V014, Assigned, Priority: Normal
+[INFO]    26010 ms Remaining Available Slots: 6
+[INFO]    26010 ms Normal Vehicle Detected. Vehicle ID: V014
+[ALERT]    27010 ms Vehicle Exit Detected. Slot ID: P07, Vehicle ID: V007
+[INFO]    27010 ms Slot Released: P07
+[INFO]    27010 ms Updated Available Slots: 7
+[INFO]    28010 ms Remaining Available Slots: 7
+[INFO]    28010 ms Normal Vehicle Detected. Vehicle ID: V015
+[INFO]    28110 ms Slot ID: P07, Vehicle ID: V015, Assigned, Priority: Normal
+[INFO]    28110 ms Remaining Available Slots: 6
+[INFO]    30010 ms Remaining Available Slots: 6
+[INFO]    30010 ms Slot ID: P15, Vehicle ID: V016, Assigned, Priority: Normal
+[INFO]    30010 ms Remaining Available Slots: 5
+[INFO]    30010 ms Normal Vehicle Detected. Vehicle ID: V016
+[INFO]    32010 ms Remaining Available Slots: 5
+[INFO]    32010 ms Normal Vehicle Detected. Vehicle ID: V017
+[INFO]    32110 ms Slot ID: P16, Vehicle ID: V017, Assigned, Priority: Normal
+[INFO]    32110 ms Remaining Available Slots: 4
+[INFO]    34010 ms Remaining Available Slots: 4
+[INFO]    34010 ms Slot ID: P17, Vehicle ID: V018, Assigned, Priority: Normal
+[INFO]    34010 ms Remaining Available Slots: 3
+[INFO]    34010 ms Normal Vehicle Detected. Vehicle ID: V018
+[INFO]    36010 ms Remaining Available Slots: 3
+[INFO]    36010 ms Normal Vehicle Detected. Vehicle ID: V019
+[INFO]    36110 ms Slot ID: P18, Vehicle ID: V019, Assigned, Priority: Normal
+[INFO]    36110 ms Remaining Available Slots: 2
+[ALERT]    37010 ms Vehicle Exit Detected. Slot ID: P05, Vehicle ID: V006
+[INFO]    37010 ms Slot Released: P05
+[INFO]    37010 ms Updated Available Slots: 3
+[INFO]    38010 ms Remaining Available Slots: 3
+[INFO]    38010 ms Slot ID: P05, Vehicle ID: V020, Assigned, Priority: Normal
+[INFO]    38010 ms Remaining Available Slots: 2
+[INFO]    38010 ms Normal Vehicle Detected. Vehicle ID: V020
+[WARNING]    39010 ms Slot ID: P19, Vehicle ID: VIP003, Assigned, Priority: VIP
+[INFO]    39010 ms Remaining Available Slots: 1
+[WARNING]    39010 ms VIP Vehicle Detected! Vehicle ID: VIP003
+[INFO]    40010 ms Remaining Available Slots: 1
+[INFO]    40010 ms Normal Vehicle Detected. Vehicle ID: V021
+[INFO]    40110 ms Slot ID: P20, Vehicle ID: V021, Assigned, Priority: Normal
+[INFO]    40110 ms Remaining Available Slots: 0
+[INFO]    42010 ms Remaining Available Slots: 0
+[ERROR]    42010 ms No available slots for Vehicle ID: V022 (Priority: Normal)
+[INFO]    42010 ms Normal Vehicle Detected. Vehicle ID: V022
+[INFO]    44010 ms Remaining Available Slots: 0
+[INFO]    44010 ms Normal Vehicle Detected. Vehicle ID: V023
+[ERROR]    44110 ms No available slots for Vehicle ID: V023 (Priority: Normal)
+[INFO]    46010 ms Remaining Available Slots: 0
+[ERROR]    46010 ms No available slots for Vehicle ID: V024 (Priority: Normal)
+[INFO]    46010 ms Normal Vehicle Detected. Vehicle ID: V024
+[ALERT]    47010 ms Vehicle Exit Detected. Slot ID: P10, Vehicle ID: V011
+[INFO]    47010 ms Slot Released: P10
+[INFO]    47010 ms Updated Available Slots: 1
+[INFO]    48010 ms Remaining Available Slots: 1
+[INFO]    48010 ms Normal Vehicle Detected. Vehicle ID: V025
+[INFO]    48110 ms Slot ID: P10, Vehicle ID: V025, Assigned, Priority: Normal
+[INFO]    48110 ms Remaining Available Slots: 0
+[INFO]    50010 ms Remaining Available Slots: 0
+[ERROR]    50010 ms No available slots for Vehicle ID: V026 (Priority: Normal)
+[INFO]    50010 ms Normal Vehicle Detected. Vehicle ID: V026
+[INFO]    52010 ms Remaining Available Slots: 0
+[INFO]    52010 ms Normal Vehicle Detected. Vehicle ID: V027
+[ERROR]    52110 ms No available slots for Vehicle ID: V027 (Priority: Normal)
+[WARNING]    53010 ms VIP Vehicle Detected! Vehicle ID: VIP004
+[ERROR]    53110 ms No available slots for Vehicle ID: VIP004 (Priority: VIP)
+[INFO]    54010 ms Remaining Available Slots: 0
+[ERROR]    54010 ms No available slots for Vehicle ID: V028 (Priority: Normal)
+[INFO]    54010 ms Normal Vehicle Detected. Vehicle ID: V028
+[INFO]    56010 ms Remaining Available Slots: 0
+[INFO]    56010 ms Normal Vehicle Detected. Vehicle ID: V029
+[ERROR]    56110 ms No available slots for Vehicle ID: V029 (Priority: Normal)
+[ALERT]    57010 ms Vehicle Exit Detected. Slot ID: P05, Vehicle ID: V020
+[INFO]    57010 ms Slot Released: P05
+[INFO]    57010 ms Updated Available Slots: 1
+[INFO]    58010 ms Remaining Available Slots: 1
+[INFO]    58010 ms Slot ID: P05, Vehicle ID: V030, Assigned, Priority: Normal
+[INFO]    58010 ms Remaining Available Slots: 0
+[INFO]    58010 ms Normal Vehicle Detected. Vehicle ID: V030
+[INFO]    60010 ms Remaining Available Slots: 0
+[INFO]    60010 ms Demo runtime reached (60000 ms). Shutting down...
+[INFO]    60010 ms Normal Vehicle Detected. Vehicle ID: V031

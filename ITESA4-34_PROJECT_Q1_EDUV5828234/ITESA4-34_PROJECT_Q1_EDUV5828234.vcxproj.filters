@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\croutine.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\event_groups.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\list.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\queue.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\stream_buffer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\tasks.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\timers.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\portable\MemMang\heap_4.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\portable\MSVC-MingW\port.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\..\..\FreeRTOS\FreeRTOS-LTS\FreeRTOS\FreeRTOS-Kernel\examples\template_configuration\FreeRTOSConfig.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="x64\Debug\ITESA4-34_PROJECT_Q1_EDUV5828234.exe" />
+    <None Include="x64\Debug\ITESA4-34_PROJECT_Q1_EDUV5828234.pdb" />
+    <None Include="ITESA4-3.800eb568\x64\Debug\ITESA4-34_PROJECT_Q1_EDUV5828234.exe.recipe" />
+    <None Include="ITESA4-3.800eb568\x64\Debug\vc143.pdb" />
+    <None Include="ITESA4-3.800eb568\x64\Debug\vc143.idb" />
+    <None Include="ITESA4-3.800eb568\x64\Debug\ITESA4-34_PROJECT_Q1_EDUV5828234.ilk" />
+  </ItemGroup>
+  <ItemGroup>
+    <Object Include="ITESA4-3.800eb568\x64\Debug\list.obj" />
+    <Object Include="ITESA4-3.800eb568\x64\Debug\main.obj" />
+    <Object Include="ITESA4-3.800eb568\x64\Debug\port.obj" />
+    <Object Include="ITESA4-3.800eb568\x64\Debug\queue.obj" />
+    <Object Include="ITESA4-3.800eb568\x64\Debug\heap_4.obj" />
+    <Object Include="ITESA4-3.800eb568\x64\Debug\event_groups.obj" />
+    <Object Include="ITESA4-3.800eb568\x64\Debug\croutine.obj" />
+    <Object Include="ITESA4-3.800eb568\x64\Debug\stream_buffer.obj" />
+    <Object Include="ITESA4-3.800eb568\x64\Debug\tasks.obj" />
+    <Object Include="ITESA4-3.800eb568\x64\Debug\timers.obj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ITESA4-3.800eb568\x64\Debug\ITESA4-34_PROJECT_Q1_EDUV5828234.log" />
+  </ItemGroup>
+</Project>
