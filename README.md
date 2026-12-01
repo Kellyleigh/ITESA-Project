@@ -184,7 +184,7 @@ This project demonstrates practical experience with:
 
 ## Author
 
-**Kelly Fourie**
+**Kelly-Leigh England(Fourie)**
 
 GitHub: [@Kellyleigh](https://github.com/Kellyleigh)
 
